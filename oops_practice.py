@@ -227,4 +227,3 @@
 #     s.area()
     
 
-bkbkuy
